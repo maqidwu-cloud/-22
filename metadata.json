@@ -1,0 +1,7 @@
+{
+  "name": "Gesture Fireworks & Memory Orbit",
+  "description": "An interactive web experience using MediaPipe hand gestures to trigger fireworks and a 3D orbiting photo gallery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
